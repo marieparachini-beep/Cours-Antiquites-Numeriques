@@ -1,16 +1,7 @@
 # Cours-Antiquites-Numeriques
 dépôt créé le 7 décembre 2026 pour *le projet de recherche expérmental* du partiel d'Antiquités Numériques.
-<Les textes d’aide sont écrits entre chevrons et sont destinés à être supprimés avant toute sauvegarde>
 
-<Un README : Pourquoi ?
-
-***La documentation d’un jeu de données doit être suffisante pour permettre à n’importe quel réutilisateur de comprendre et d’évaluer sa qualité. Le README fourni des informations complémentaires et accessibles lorsqu’elles ne sont pas déjà mises à disposition dans les métadonnées du jeu de données, dans les métadonnées des fichiers, et/ou dans des fichiers associés, ou des fichiers accessibles à long terme sur des services d’hébergement (entrepôt de fichiers ou publication). Dans ce dernier cas, nous vous prions d’inclure les URLs des documents en question ou leurs références***>
-
-<Privilégier les formats text document (.txt), ou markdown (.md)>
-
-Modèle de Fichier RDG README --- Général --- Version: 0.1 (2022-11-22) 
-
-Ce fichier README a été généré le [YYYY-MM-DD] par [NAME].
+Ce fichier README a été généré le 2026-12-08 par Marie Parachini.
 
 Dernière mise-à-jour le : [YYY-MM-DD].
 
