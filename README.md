@@ -1,2 +1,2 @@
-# Cours-Antiquit-s-Num-riques
+# Cours-Antiquites-Numeriques
 atelier du 08/12
