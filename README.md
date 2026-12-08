@@ -9,17 +9,14 @@ Dernière mise-à-jour le : [YYY-MM-DD].
 
 ## Titre du jeu de données :
  
-## DOI:
+## DOI: Non applicable
  
 ## Adresse de contact :
- 
-<Ci-après suit une liste d’éléments suggérés pour vous aider à enrichir, si nécessaire, votre documentation. La pertinence de certains dépend de la discipline du jeu de données ou du contexte de production>
-
-<***Supprimer toute section non-applicable***>
 
 # INFORMATIONS METHODOLOGIQUES
 
 ## Conditions environnementales / experimentales : 
+atelier final du cours d'Antiquités Numériques.
 
 ## Description des sources et méthodes utilisées pour collecter et générer les données :
 <Si applicable, décrire les standards, les informations de calibration, les instruments utilisés, etc.>
