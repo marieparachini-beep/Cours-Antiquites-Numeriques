@@ -27,7 +27,6 @@ Ovide, [*Métamorphoses*](#bookmark=id.a85hij2lq29o)                            
 Sénèque, [*Lettres à Lucilius*](#bookmark=id.begp8dzdynca)                                                                                  Traduction ...  
 Pline l’Ancien, [*Historia naturalis*](#bookmark=id.isy7887hkw4s)                                                                       Traduction ...
 
-[**Bibliographie**](#bookmark=id.bwta6q9keegk)
 
 **AUTEURS GRECS :** 
 
@@ -949,40 +948,5 @@ L'âge qui a la dureté du fer est venu le dernier ; aussitôt ont fait irruptio
 In trimatu suo cuique dimidiam esse mensuram futurae certum est. In plenum autem cuncto mortalium generi minorem in dies fieri propemodum observatur rarosque patribus proceriores, consumente ubertatem seminum exustione, in cuius vices nunc vergat aevum. In Creta terrae motu rupto monte inventum est corpus stans xlvi cubitorum, quod alii Orionis, alii Oti esse tradunt. Orestis corpus oraculi iussu refossum vii cubitorum fuisse monumentis creditur. Iam vero ante annos prope mille vates ille Homerus non cessavit minora corpora mortalium quam prisca conqueri.
 
 C'est un fait avéré qu'à l'âge de trois ans, chacun a la moitié de sa taille future. Dans l'ensemble, on peut le plus souvent constater que la race humaine devient de jour en jour plus petite ; rarement, les enfants sont plus grands que leurs pères, car la richesse séminale s'épuise à mesure que notre époque se rapproche de la phase de l'embrasement universel. En Crète, lors d'un tremblement de terre qui entrouvrit une montagne, on découvrit un corps debout, de quarante six coudées, que les uns ont attribué à Orion, les autres à Otus. Le corps d'Oreste, déterré par ordre de l'oracle, avait sept coudées, si nous en croyons les historiens. Mais déjà il y a près de mille ans, le grand poète Homère ne cessait de déplorer que les mortels fussent plus petits que jadis.  
-**Bibliographie** 
-
-Angevin, Raphaël. « Gigantum ossa et arma heroum ». *Mélanges de l’École française de Rome \- Antiquité*, no 127‑1 (avril 2015).
-
-Conche, Marcel. *Fragments et témoignages \- Anaximandre*. Presses universitaires de France, 1991\. 
-
-Cordier, Pierre. « L’ethnographie romaine et ses primitifs : les paradoxes de la « préhistoire » au présent ». *Anabases*, no 3 (2006): p. 173‑193.
-
-Desclos, Marie-Laurence. « Représentations platoniciennes du temps d’avant ». *Anabases. Traditions et réceptions de l’Antiquité*, no 3 (mars 2006): p. 111‑136. 
-
-Diels, Hermann. *Die Fragmente der Vorsokratiker*. Zehnte Auflage hrsg. von Walther Kranz. Weidmann, 1903\.
-
-Ernout, Alfred, et Antoine Meillet. *Dictionnaire étymologique de la langue latine / histoire des mots*. Klincksieck, 2001\.
-
-Hadot, Pierre. *Le voile d’Isis : essai sur l’histoire de l’idée de nature*. Gallimard, 2004\. 
-
-Kany-Turpin, José. « Notre passé antérieur prophétisé ? Lucrèce, “De rerum natura”, V, 925-1457 ». *Anabases*, no 3 (janvier 2006): p. 155‑171. 
-
-López-Ruiz, Carolina. *Greek Mythology : From Creation to First Humans*. Oxford University Press, 2025\.
-
-Mayor, Adrienne. *The First Fossil Hunters : Dinosaurs, Mammoths, and Myth in Greek and Roman Times*. Princeton University Press, 2011\.
-
-Phillips, E. D. « The Greek Vision of Prehistory ». *Antiquity* 38, no 151 (1964): p.171‑178.
-
-Riu, Xavier. « La place du vraisemblable dans la littérature grecque ». *Pallas. Revue d’études antiques*, no 91 (février 2013): p. 49-60.
-
-Saïd, Suzanne. *Approches de la mythologie grecque : lectures anciennes et modernes*. Nouvelle édition revue, Corrigée et Augmentée par l’auteur. Les Belles Lettres, 2008\. 
-
-Testart, Alain. *Avant l’histoire : l’évolution des sociétés, de Lascaux à Carnac*. Éditions Gallimard, 2012\. 
-
-Vernant, Jean-Pierre. *Mythe et pensée chez les Grecs : études de psychologie historique*. 2005\. 
-
-Veyne, Paul. *Les Grecs ont-ils cru à leurs mythes ? Essai sur l’imgination constituante*. Points Essais. Points, 2014\.
-
-Yan, Di. « Greek myths in motion : creation, adaptation and cultural transmission \- (C.) López-Ruiz Greek Mythology. From Creation to First Humans. » *The Classical Review* 75, no 2 (2025): 566‑568. 
 
 [^1]:  Trad modifiée de Conche, *Fragments et témoignages Anaximandre : texte grec, traduction, introduction et commentaire*, PUF, 1991	
