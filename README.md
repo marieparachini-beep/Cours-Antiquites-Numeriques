@@ -3,7 +3,7 @@ dépôt créé le 7 décembre 2026 pour *le projet de recherche expérmental* du
 
 Ce fichier README a été généré le 2026-12-08 par Marie Parachini.
 
-Dernière mise-à-jour le : [YYY-MM-DD].
+Dernière mise-à-jour le : [2026-12-15].
 
 # INFORMATIONS GENERALES
 
