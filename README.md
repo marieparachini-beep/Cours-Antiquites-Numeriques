@@ -37,9 +37,3 @@ YYYY-MM-DD-description.md
 
 ## Arborescence/plan de classement des fichiers : 
 classés par date de création.
-
-# INFORMATIONS SPECIFIQUES AUX DONNEES POUR : [NOM DU FICHIER]
-
-<Le cas échéant, reproduire cette section pour chaque dossier ou fichier.
-Les éléments se répétant peuvent être expliqués dans une section initiale commune.>
-
