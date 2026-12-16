@@ -3,15 +3,14 @@ dépôt créé le 7 décembre 2026 pour *le projet de recherche expérmental* du
 
 Ce fichier README a été généré le 2026-12-08 par Marie Parachini.
 
-Dernière mise-à-jour le : [2026-12-15].
+Dernière mise-à-jour le : [2026-12-16].
 
 # INFORMATIONS GENERALES
 
-## Titre du jeu de données :
+## Titre du jeu de données : 
+Critique de l'analyse lexiale de Mistral de mon corpus primaire
  
 ## DOI: Non applicable
- 
-## Adresse de contact :
 
 # INFORMATIONS METHODOLOGIQUES
 
@@ -19,45 +18,26 @@ Dernière mise-à-jour le : [2026-12-15].
 atelier final du cours d'Antiquités Numériques.
 
 ## Description des sources et méthodes utilisées pour collecter et générer les données :
-<Si applicable, décrire les standards, les informations de calibration, les instruments utilisés, etc.>
+Copié collé journal
 
 ## Méthodes de traitement des données :
 <Si applicable, décrire le traitement des données et inclure tout détail pouvant être important pour réutiliser ou reproduire les données. Commenter chaque étape.
 Par exemple, inclure les méthodes de nettoyage et d’analyse ; les codes et/ou algorythmes ; les procédés d’anonymisation ou de pseudonymisation pour les données sensibles concernant les humains ou des espèces menacées>
 
-## Vérifications d’assurance-qualité faites sur les données :
-
-## Autres informations contextuelles :
-<Toute information que vous considérez importante pour évaluer la qualité du jeu de données ou pour sa réutilisation : par exemple, des informations concernant les logiciels nécessaires pour interpréter les données.
-Si applicable et non-inclus préalablement, ajouter les noms complets et les versions de tous les logiciels, de tous les paquets et de toutes les librairies nécessaires pour lire et interpréter les données *e.g.* pour compiler les scripts.>
+## Vérifications d’assurance-qualité faites sur les données : 
+relecture du processus de réflexion de Mistral.
 
 # APERCUS DES DONNEES ET FICHIERS
 
 
-## Convention de nommage des fichiers :
+## Convention de nommage des fichiers : 
+YYYY-MM-DD-description.md
 
-## Arborescence/plan de classement des fichiers :
-
+## Arborescence/plan de classement des fichiers : 
+classés par date de création.
 
 # INFORMATIONS SPECIFIQUES AUX DONNEES POUR : [NOM DU FICHIER]
 
 <Le cas échéant, reproduire cette section pour chaque dossier ou fichier.
 Les éléments se répétant peuvent être expliqués dans une section initiale commune.>
 
-<Pour les données tabulaires, fournir un dictionaire des données/manuel de codage contenant les information suivantes :>
-## Liste des variables/entêtes de colonne :
-
-Pour chaque nom de variable ou entête de colonne, indiquer :
- 
-	-- le nom complet de la variable sous forme “lisible par les humains” ; 
-	-- la description de la variable ; 
-	-- unité de mesure, si applicable ; 
-	-- séparateur décimal *i.e.* virgule ou point, si applicable ; 
-	-- valeurs autorisées : liste ou plage de valeurs, ou domaine ;
-	-- format, si applicable, e.g. date>
-
-## Code des valeurs manquantes : 
-<Definir les codes ou symboles utilisés pour les valeurs manquantes.>
-
-## Informations additionnelles : 
-<Toute information que vous jugez utile pour mieux comprendre le fichier>
