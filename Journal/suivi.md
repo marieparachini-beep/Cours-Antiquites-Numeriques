@@ -10,4 +10,6 @@ mise à jour des réglages de Mistral (voir README).
 - Mon sujet de mémoire est le suivant : *APPROCHES ANTIQUES DES PREMIERES SOCIETES HUMAINES*
 - J'ai transformé mon plan de mémoire détaillé initialement au format google doc en format markdown. Je l'ai ensuite déposé dans le dossier Data.
 
-## Comparaison critique
+## 2026/12/15
+# Critique du résultat
+
