@@ -11,7 +11,7 @@
 - Mon sujet de mémoire est le suivant : *APPROCHES ANTIQUES DES PREMIERES SOCIETES HUMAINES*
 - J'ai transformé mon plan de mémoire détaillé initialement au format google doc en format markdown. Je l'ai ensuite déposé dans le dossier Data.
 
-## 2026/12/15
+## 2026/12/16
 # Critique du résultat
 - Tout d'abord, lorsque j'ai demandé à Mistral de convertir en format markdown mon prompt 1 et son résultat, l'IA a légèrement modifié ce qu'elle avait généré : elle indique que cela est dû à une modification du prompt 2 (qui était à l'origine à la suite du prompt 1 avant que Mme Morlock précise qu'il était plus pratique de faire un prompt par fichier) ce qui a donc tronqué le résultat. Mistral a notamment modifié l'en-tête, où mon corpus a été renommé "Prométhée", ce qui est certainement dû au fait que 4 de mes 20 textes le mentionnent, et que la thématique générale de corpus est la genèse de l'Humanité, qui est souvent associé au geste salvateur du titan Prométhée. Cela aurait certainement pu être évité si j'avais mis la température au minimum pour la conversion. 
 - Ensuite, pour ce qui est du contenu en lui-même, le résultat du prompt 2 est pertinent, notamment pour ma troisième et quatrième partie; cela me permet même de prévoir des segments à inclure dans IV. C), comme par exemple la "Peur", le "Malheur", la "Déchéance morale" et la "Tromperie". De manière générale, le résultat coïncide avec mon plan; il n'y a aucune surprise ou bizarrerie à signaler.
