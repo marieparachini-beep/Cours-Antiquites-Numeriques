@@ -18,11 +18,13 @@ Critique de l'analyse lexiale de Mistral de mon corpus primaire
 atelier final du cours d'Antiquités Numériques.
 
 ## Description des sources et méthodes utilisées pour collecter et générer les données :
-Copié collé journal
+- désactivation du mode "apprentissage" car je ne souhaite pas que mon modèle soit influencé par les autres prompts de cette expérience.
+- désactivation du mode "Autoriser l'utilisation de vos interactions avec Vibe pour entraîner les modèles d'IA de Mistral", pour des raisons de droits d’auteurs car mon corpus comprend des textes et des traductions qui ne sont pas libres de droit.
+- activation du mode "réflexion" dans le chat Mistral, car mon corpus est très lourd (80 pages) et qu'il comprend des textes latins, grecs et leur traduction française, tout cela voué à être analyser par l'IA.
+- Le modèle utilisé est Mistral Medium 3.5.
 
 ## Méthodes de traitement des données :
-<Si applicable, décrire le traitement des données et inclure tout détail pouvant être important pour réutiliser ou reproduire les données. Commenter chaque étape.
-Par exemple, inclure les méthodes de nettoyage et d’analyse ; les codes et/ou algorythmes ; les procédés d’anonymisation ou de pseudonymisation pour les données sensibles concernant les humains ou des espèces menacées>
+J'ai demandé à Mistral de générer une analyse lexicale de mon corpus primaire, dans le but de comparer le résultat au plan détaillé de mon mémoire. Mes prompts n'avaient pas de protocole particulier, mais j'ai tenté d'être claire et concise, et de faire une phrase par tâche.
 
 ## Vérifications d’assurance-qualité faites sur les données : 
 relecture du processus de réflexion de Mistral.
