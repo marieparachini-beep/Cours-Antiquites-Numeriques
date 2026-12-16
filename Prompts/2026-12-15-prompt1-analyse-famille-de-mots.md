@@ -2,7 +2,7 @@
 
 Corpus : *Corpus final.pdf*, 20 textes (traductions françaises + originaux grecs et latins) sur Prométhée et les origines de la civilisation. 332 blocs de texte, 12 705 tokens français analysés.
 
-> Note : le début de la conversation ayant été tronqué, le prompt 1 est restitué sous forme reformulée et son résultat l'est à partir des données conservées (le détail des familles à 7 textes et moins figure intégralement dans le résultat du prompt 2).
+> Note : le début de la conversation ayant été tronqué, le prompt 1 est restitué sous forme reformulée et son résultat l'est à partir des données conservées.
 
 ---
 
