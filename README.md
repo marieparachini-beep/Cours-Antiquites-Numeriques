@@ -1,5 +1,5 @@
 # Cours-Antiquites-Numeriques
-dépôt créé le 7 décembre 2026 pour *le projet de recherche expérmental* du partiel d'Antiquités Numériques.
+Dépôt créé le 7 décembre 2026 pour *le projet de recherche expérmental* du partiel d'Antiquités Numériques.
 
 Ce fichier README a été généré le 2026-12-08 par Marie Parachini.
 
@@ -8,7 +8,7 @@ Dernière mise-à-jour le : 2026-12-16.
 # INFORMATIONS GENERALES
 
 ## Titre du jeu de données : 
-Critique de l'analyse lexiale de Mistral de mon corpus primaire.
+Critique de l'analyse lexicale de Mistral de mon corpus primaire.
  
 ## DOI: Non applicable
 
@@ -27,7 +27,7 @@ Atelier final du cours d'Antiquités Numériques.
 J'ai demandé à Mistral de générer une analyse lexicale de mon corpus primaire, dans le but de comparer le résultat au plan détaillé de mon mémoire. Mes prompts n'avaient pas de protocole particulier, mais j'ai tenté d'être claire et concise, et de faire une phrase par tâche.
 
 ## Vérifications d’assurance-qualité faites sur les données : 
-relecture du processus de réflexion de Mistral.
+Relecture du processus de réflexion de Mistral.
 
 # APERCUS DES DONNEES ET FICHIERS
 
