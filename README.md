@@ -8,14 +8,14 @@ Dernière mise-à-jour le : 2026-12-16.
 # INFORMATIONS GENERALES
 
 ## Titre du jeu de données : 
-Critique de l'analyse lexiale de Mistral de mon corpus primaire
+Critique de l'analyse lexiale de Mistral de mon corpus primaire.
  
 ## DOI: Non applicable
 
 # INFORMATIONS METHODOLOGIQUES
 
 ## Conditions environnementales / experimentales : 
-atelier final du cours d'Antiquités Numériques.
+Atelier final du cours d'Antiquités Numériques.
 
 ## Description des sources et méthodes utilisées pour collecter et générer les données :
 - désactivation du mode "apprentissage" car je ne souhaite pas que mon modèle soit influencé par les autres prompts de cette expérience.
